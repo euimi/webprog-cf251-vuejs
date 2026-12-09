@@ -3,7 +3,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  /* ---------- 1. GREETING + LIVE ORAS ---------- */
   var profileBox = document.querySelector(".profile");
 
   if (profileBox) {
@@ -69,7 +68,6 @@ document.addEventListener("DOMContentLoaded", function () {
     setActive(current);
   }
 
-  /* ---------- 3. FADE-IN NG MGA BOX ---------- */
   var revealTargets = document.querySelectorAll(".main > div");
 
   if ("IntersectionObserver" in window && !reduceMotion) {
@@ -128,7 +126,6 @@ document.addEventListener("DOMContentLoaded", function () {
     document.body.style.overflow = "";
   }
 
-  /* buksan ang lightbox gamit ang click o Enter (keyboard-friendly) */
   allPhotos.forEach(function (img) {
     img.tabIndex = 0;
 
@@ -166,7 +163,6 @@ document.addEventListener("DOMContentLoaded", function () {
     if (e.key === "ArrowRight") showPhoto(currentPhoto + 1);
   });
 
-  /* gallery filter (all / me / collection / food) */
   var galGrid = document.getElementById("galGrid");
   var galFilters = document.querySelectorAll(".gal-filter");
 
