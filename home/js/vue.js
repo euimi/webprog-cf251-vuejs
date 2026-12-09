@@ -758,7 +758,6 @@ const app = Vue.createApp({
         {name: 'Fish', url: 'images/img_fish.svg'},
         {name: 'Pizza', url: 'images/img_pizza.svg'},
         {name: 'Rice', url: 'images/img_rice.svg'}
-]
       ]
     }
   }
