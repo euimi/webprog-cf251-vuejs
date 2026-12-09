@@ -751,13 +751,14 @@ const app = Vue.createApp({
     return {
       message: "CSS and Javascript in their own folders/files",
       manyFoods: [
-        {name: 'Burrito', url: 'img_burrito.svg'},
-        {name: 'Salad', url: 'img_salad.svg'},
-        {name: 'Cake', url: 'img_cake.svg'},
-        {name: 'Soup', url: 'img_soup.svg'},
-        {name: 'Fish', url: 'img_fish.svg'},
-        {name: 'Pizza', url: 'img_pizza.svg'},
-        {name: 'Rice', url: 'img_rice.svg'}
+        {name: 'Burrito', url: 'images/img_burrito.svg'},
+        {name: 'Salad', url: 'images/img_salad.svg'},
+        {name: 'Cake', url: 'images/img_cake.svg'},
+        {name: 'Soup', url: 'images/img_soup.svg'},
+        {name: 'Fish', url: 'images/img_fish.svg'},
+        {name: 'Pizza', url: 'images/img_pizza.svg'},
+        {name: 'Rice', url: 'images/img_rice.svg'}
+]
       ]
     }
   }
