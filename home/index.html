@@ -1,78 +1,40 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>My first Vue page</title>
-  <link rel="stylesheet" href="css/style.css?version=0.1">
-  <link rel="stylesheet" href="css/css-grid.css?version=0.2">
-<link rel="stylesheet" href="css/flexbox.css?version=0.1">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vue Hello World</title>
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 2rem;
+    }
+    .msg {
+      display: inline-block;
+      margin-top: 0.5rem;
+      padding: 0.35rem 0.65rem;
+      background-color: #86efac;
+      font-weight: bold;
+    }
+  </style>
 </head>
 <body>
-
-<h1>Vue Example</h1>
-
-<p>The message is taken from 'data' inside the Vue instance by writing {{ message }} inside the div with id="app".</p>
-
-<div id="app">
-  {{ message }}
-</div>
-
-<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
-<script src="js/vue.js"></script>
-
-<h1>Personal Profile Web page of Joe Gene Quesada </h1>
-
-<div class="container">
-  <div>1
-
-    About Me<br>
- ( Do not include birthdate / age / contact information)<br>
-
+  <div id="app">
+    <h1>Vue Example</h1>
+    <p>The message is taken from data inside the Vue instance by writing {{ message }} inside the div with id="app".</p>
+    <div class="msg">{{ message }}</div>
   </div>
-  <div>2
-Education / Achievements<br>
 
-<div class="container2">
-  <div>1    Course  BS Computer Science Ateneo de Manila 1992 </div>
-  <div>2    MS Computer and Informatio Systems University of Michigan 2000 </div>
-</div>
-
-
-
-
-
-  </div>
-  <div>3
-
-    IT Experience<br>
- Programmer Analyst  SSCI Inc. 1992-1993 <br>
-
-  </div>  
-  <div>4
-Hobbies & Interests<br>
-Cycling<br>
-Classical Guitar<br>
-
-  </div>
-  <div>5
-
-Goals In Life / Dream<br>
- To challenge my students to achieve their goals and dreams in IT<br>
- To start startups with my students and aim for Unicorn status<br>
-
-  </div>
-  <div>6  
-
-Picture Gallery<br>
- <img src="https://www.w3schools.com/html/img_girl.jpg" alt="Girl with a jacket" width="500" height="600">
-
-  </div>  
-  <div>7</div>
-  <div>8</div>  
-</div>
-
-
-
-
-
+  <script>
+    const { createApp } = Vue;
+    createApp({
+      data() {
+        return {
+          message: "Hello World!"
+        };
+      }
+    }).mount("#app");
+  </script>
 </body>
 </html>
