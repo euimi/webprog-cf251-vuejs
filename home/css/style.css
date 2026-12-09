@@ -48,7 +48,6 @@ body {
 
 button, input, textarea, select { font-family: inherit; }
 
-/* PAGE + LACE SIDES */
 .page {
   position: relative;
   display: flex;
@@ -89,7 +88,6 @@ button, input, textarea, select { font-family: inherit; }
 .top    { order: -2; }
 .navbar { order: -1; }
 
-/* NAVBAR */
 .navbar {
   position: sticky;
   top: 14px;
@@ -168,7 +166,6 @@ button, input, textarea, select { font-family: inherit; }
   text-underline-offset: 4px;
 }
 
-/* HEADER BANNER */
 .container > .top {
   flex: 1 1 100%;
   min-width: 0;
@@ -198,7 +195,6 @@ h1 {
 
 .top h1 { font-size: clamp(0.95rem, 2.4vw, 1.9rem); }
 
-/* BASIC TEXT */
 h2 {
   margin: 0 0 9px;
   padding-bottom: 6px;
@@ -233,7 +229,6 @@ li {
 
 .lead { margin: 0 0 14px; color: var(--muted); }
 
-/* MAIN COLUMN */
 .container > .main {
   flex: 1 1 520px;
   min-width: 0;
@@ -301,7 +296,6 @@ li {
 
 .sec:not(.about-page) > .lead { text-align: center; margin-bottom: 22px; }
 
-/* PAGE 1: ABOUT */
 .main > .sec.about-page {
   background-color: #fffcfe;
   border: 1px solid #f8dfea;
@@ -489,7 +483,6 @@ li {
   .about-panel .btns { margin-top: 18px; gap: 12px; }
 }
 
-/* BUTTONS */
 .btns { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
 
 .btn {
@@ -529,7 +522,6 @@ li {
   border-color: var(--box-border);
 }
 
-/* CARDS (education, skills, goals) */
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
 
 .card {
@@ -609,7 +601,6 @@ li {
 .skills li:nth-child(3n+2) { background: #ffeccf; }
 .skills li:nth-child(3n)   { background: #efe6ff; }
 
-/* PAGE 2: HOBBIES */
 .main > .sec.hobbies {
   background: #ffeef5;
 }
@@ -686,7 +677,6 @@ li {
 .hb-col.tall .hb-box { flex: 1; }
 .hb-col.tall .hb-inner { display: flex; align-items: center; justify-content: center; text-align: center; }
 
-/* GALLERY */
 .main > .sec.gallery {
   display: flex;
   flex-direction: column;
@@ -820,7 +810,6 @@ li {
   .gal-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
-/* CONTACT */
 .contact .btns {
   width: 100%;
   max-width: 560px;
@@ -834,7 +823,6 @@ li {
 
 .contact .btn { padding: 10px 26px; font-size: 1rem; }
 
-/* RIGHT SIDEBAR (music + calendar) */
 .side {
   flex: 0 0 300px;
   min-width: 0;
@@ -1069,7 +1057,6 @@ li {
 .cal-day.is-other { color: #f2b5c9; background: linear-gradient(#fffafc, #fff0f5); }
 .cal-day.is-today { color: #d63c78; background: linear-gradient(#ffd6e5, #ffb8d0); border-color: #ee9db5; }
 
-/* FOOTER */
 .foot {
   flex: 1 1 100%;
   padding: 10px 0 4px;
@@ -1082,7 +1069,6 @@ li {
 .foot small { font-size: 0.75rem; color: var(--muted); }
 .foot small a { color: var(--berry); }
 
-/* SCRIPT HELPERS (reveal, lightbox, back-to-top) */
 .reveal { opacity: 0; transform: translateY(14px); transition: opacity 0.5s ease, transform 0.5s ease; }
 .reveal.is-visible { opacity: 1; transform: none; }
 
@@ -1162,7 +1148,6 @@ li {
 .to-top.is-shown { opacity: 1; visibility: visible; transform: none; }
 .to-top:hover { color: #d63c78; }
 
-/* FONTS */
 h1, h2, h3,
 .w-title, .hero-name, .profile-name,
 .nav-links a, .btn, .cal-head, .track-artist {
@@ -1178,7 +1163,6 @@ h1, h2, h3,
 
 .about-title { font-family: var(--font); font-weight: 400; }
 
-/* SNOOPY CURSOR (Sparkling Snoopy by Loky, CC BY-NC) */
 :root {
   --c-default:  url("cursors/default-0.png") 0 0, auto;
   --c-pointer:  url("cursors/pointer-0.png") 0 0, pointer;
@@ -1220,7 +1204,6 @@ input[type="password"], input[type="number"], textarea, [contenteditable="true"]
 
 @media (hover: none) { html, body, * { cursor: auto; } }
 
-/* RESPONSIVE */
 @media (max-width: 900px) {
   .about-frame { flex-direction: column; }
   .about-frame > .profile { flex-basis: auto; width: 260px; }
@@ -1264,7 +1247,6 @@ input[type="password"], input[type="number"], textarea, [contenteditable="true"]
   .reveal, .to-top, .gal-grid { transition: none; }
 }
 
-/* MUSIC: mini player buttons + playlist popup */
 .musiccontrols { display: flex; justify-content: center; gap: 5px; }
 
 .musiccontrols button,
@@ -1408,15 +1390,15 @@ input[type="password"], input[type="number"], textarea, [contenteditable="true"]
   .playlistGrid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
   .musicPopup { height: 470px; }
 }
-    
-#app {
-      display: inline-block;
-      padding: 10px;
-      font-size: x-large;
-      background-color: lightgreen;
+
+.msg {
+  display: inline-block;
+  padding: 10px;
+  font-size: x-large;
+  background-color: lightgreen;
 }
 
-#app > div {
+.foods {
   border: solid black 1px;
   width: 80%;
   padding: 10px;
@@ -1425,7 +1407,7 @@ input[type="password"], input[type="number"], textarea, [contenteditable="true"]
   justify-content: space-around;
 }
 
-figure {
+.foods figure {
   width: 80px;
   padding: 10px;
   margin: 10px;
@@ -1433,12 +1415,10 @@ figure {
   border-radius: 5px;
 }
 
-figcaption {
+.foods figcaption {
   text-align: center;
 }
 
-img {
+.foods img {
   width: 100%;
 }
-
-  
