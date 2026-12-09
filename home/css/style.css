@@ -1409,10 +1409,36 @@ input[type="password"], input[type="number"], textarea, [contenteditable="true"]
   .musicPopup { height: 470px; }
 }
     
-    #app {
+#app {
       display: inline-block;
       padding: 10px;
       font-size: x-large;
       background-color: lightgreen;
-    }
+}
+
+#app > div {
+  border: solid black 1px;
+  width: 80%;
+  padding: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+figure {
+  width: 80px;
+  padding: 10px;
+  margin: 10px;
+  background-color: lightskyblue;
+  border-radius: 5px;
+}
+
+figcaption {
+  text-align: center;
+}
+
+img {
+  width: 100%;
+}
+
   
