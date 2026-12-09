@@ -1,8 +1,10 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>My first Vue page</title>
-  <link rel="stylesheet" href="css/style.css?version=0.1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yome's Personal Profile</title>
+<link rel="stylesheet" href="css/rwd.css?version=9.1">
 </head>
 <body>
 
@@ -16,6 +18,261 @@
 
 <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
 <script src="js/vue.js"></script>
+  
+<div class="page">
 
+  <nav class="navbar">
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#hobbies">Hobbies</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#goals">Goals</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+
+    <div class="top" id="top">
+      <h1>Welcome to my Personal Web Profile!</h1>
+    </div>
+
+    <div class="main">
+
+      <div class="sec about-page" id="about">
+
+        <div class="about-frame">
+
+          <div class="profile" id="profile">
+            <img class="profile-pic" src="https://i.pinimg.com/1200x/a1/eb/6e/a1eb6e5f2f3a7e951cbcd1332ee30da7.jpg" alt="Yumi's profile picture" referrerpolicy="no-referrer">
+            <h2 class="profile-name">Yumika Yvhon Deocampo</h2>
+          </div>
+
+          <div class="about-panel">
+
+            <div class="about-text">
+              <div class="about-title">About Me</div>
+              <p class="hello">Hi, I'm</p>
+              <h2 class="hero-name">Yumika Yvhon Deocampo</h2>
+              <p class="hero-role">BS Computer Science &middot; Cybersecurity &amp; Forensics</p>
+              <p>You can call me Yumi or Mika. I am 19 years old and I live in Para&ntilde;aque City. Right now, I am a second-year college student at Asia Pacific College, taking up BS Computer Science with a specialization in Cybersecurity and Forensics.</p>
+              <p>I chose this course because I want a practical degree that will help me build a stable future in the tech industry. Right now, I am focused on finishing my subjects, learning new tools, and working on small projects along the way.</p>
+              <div class="btns">
+                <a class="btn primary" href="#hobbies">View Hobbies</a>
+                <a class="btn" href="#education">Academic Journey</a>
+              </div>
+            </div>
+
+            <div class="facts">
+              <div class="info-card"><b>Age</b><span>19</span></div>
+              <div class="info-card"><b>Location</b><span>Para&ntilde;aque City</span></div>
+              <div class="info-card"><b>Program</b><span>BSCS - Cybersecurity &amp; Forensics</span></div>
+              <div class="info-card"><b>School</b><span>Asia Pacific College</span></div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="sec hobbies" id="hobbies">
+        <h2>Hobbies &amp; Interests</h2>
+        <div class="hb-board">
+
+          <div class="hb-col">
+            <div class="hb-box">
+              <div class="hb-title">&#9825; video games</div>
+              <div class="hb-inner">
+              </div>
+            </div>
+            <div class="hb-box pink">
+              <div class="hb-title">&#9825; collecting</div>
+              <div class="hb-inner">
+              </div>
+            </div>
+          </div>
+
+          <div class="hb-col">
+            <div class="hb-box pink">
+              <div class="hb-title">&#9825; movies &amp; series</div>
+              <div class="hb-inner">
+              </div>
+            </div>
+            <div class="hb-box">
+              <div class="hb-title">&#9825; music</div>
+              <div class="hb-inner">
+              </div>
+            </div>
+          </div>
+
+          <div class="hb-col tall">
+            <div class="hb-box pink">
+              <div class="hb-title">&#9825; cooking &amp; baking</div>
+              <div class="hb-inner">
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="sec education" id="education">
+        <h2>Academic Journey</h2>
+        <p class="lead">My educational background and current track.</p>
+        <div class="cards one-col">
+          <div class="card"><span class="years">Present &middot; 2nd Year</span><h3>BS Computer Science</h3><p>Specializing in Cybersecurity and Forensics at Asia Pacific College.</p></div>
+          <div class="card"><span class="years">2023 &ndash; 2025</span><h3>Senior High School, STEM-IT</h3><p>Graduated SHS at Asia Pacific College.</p></div>
+        </div>
+      </div>
+
+      <div class="sec skills" id="skills">
+        <h2>Skills</h2>
+        <div class="cards">
+          <div class="card"><h3>Frontend Development</h3><ul><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></div>
+          <div class="card"><h3>Database</h3><ul><li>MySQL</li></ul></div>
+          <div class="card"><h3>Backend Development</h3><ul><li>Java</li><li>Python</li></ul></div>
+          <div class="card"><h3>Design &amp; Prototyping</h3><ul><li>Figma</li></ul></div>
+          <div class="card"><h3>Version Control &amp; Collaboration</h3><ul><li>GitHub</li></ul></div>
+        </div>
+      </div>
+
+      <div class="sec goals" id="goals">
+        <h2>Goals</h2>
+      </div>
+
+      <div class="sec gallery" id="gallery">
+        <h2>Gallery</h2>
+
+        <div class="gal-frame">
+          <div class="gal-inner">
+            <div class="gal-grid" id="galGrid">
+
+              <figure class="gal-card">
+                <img src="https://i.pinimg.com/1200x/a1/eb/6e/a1eb6e5f2f3a7e951cbcd1332ee30da7.jpg" alt="Photo 1" referrerpolicy="no-referrer" loading="lazy">
+              </figure>
+
+              <figure class="gal-card">
+                <img src="https://i.pinimg.com/1200x/a1/eb/6e/a1eb6e5f2f3a7e951cbcd1332ee30da7.jpg" alt="Photo 2" referrerpolicy="no-referrer" loading="lazy">
+              </figure>
+
+              <figure class="gal-card">
+                <img src="https://i.pinimg.com/1200x/a1/eb/6e/a1eb6e5f2f3a7e951cbcd1332ee30da7.jpg" alt="Photo 3" referrerpolicy="no-referrer" loading="lazy">
+              </figure>
+
+              <figure class="gal-card">
+                <img src="https://i.pinimg.com/1200x/a1/eb/6e/a1eb6e5f2f3a7e951cbcd1332ee30da7.jpg" alt="Photo 4" referrerpolicy="no-referrer" loading="lazy">
+              </figure>
+
+              <figure class="gal-card">
+                <img src="https://i.pinimg.com/1200x/a1/eb/6e/a1eb6e5f2f3a7e951cbcd1332ee30da7.jpg" alt="Photo 5" referrerpolicy="no-referrer" loading="lazy">
+              </figure>
+
+              <figure class="gal-card">
+                <img src="https://i.pinimg.com/1200x/a1/eb/6e/a1eb6e5f2f3a7e951cbcd1332ee30da7.jpg" alt="Photo 6" referrerpolicy="no-referrer" loading="lazy">
+              </figure>
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sec contact" id="contact">
+        <h2>Connect</h2>
+        <p class="lead">Links and contact channels.</p>
+        <div class="btns">
+          <a class="btn" href="https://github.com/euimi" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+          <a class="btn" href="mailto:you@email.com">Email</a>
+        </div>
+      </div>
+
+    </div>
+
+    <aside class="side">
+      <div class="rs-outer">
+        <div class="rs-inner">
+
+          <div class="rs-box">
+            <div class="rs-cover"><img id="miniCover" src="cover.jpg" alt="" onerror="this.style.display='none'"></div>
+            <div class="rs-song">
+              <b class="track-artist" id="miniSongArtist"></b>
+              <span class="track-title" id="miniSongTitle"></span>
+            </div>
+            <div class="musiccontrols">
+              <button id="prevBtn" type="button" aria-label="Previous">&#9198;</button>
+              <button id="playBtn" type="button" aria-label="Play">&#9654;</button>
+              <button id="nextBtn" type="button" aria-label="Next">&#9197;</button>
+              <button id="expandBtn" type="button" title="playlists" aria-label="Open playlists">&#9825;</button>
+            </div>
+            <audio id="audioPlayer" preload="auto"></audio>
+            <div style="position:fixed;left:-9999px;top:0;width:200px;height:200px;overflow:hidden;" aria-hidden="true"><div id="ytPlayer"></div></div>
+          </div>
+
+          <div class="widget today-widget">
+            <div class="cal">
+              <div class="cal-head">
+                <button class="cal-nav" id="calPrev" type="button" aria-label="Previous month">&#8249;</button>
+                <span id="calTitle"></span>
+                <button class="cal-nav" id="calNext" type="button" aria-label="Next month">&#8250;</button>
+              </div>
+              <div class="cal-grid" id="calGrid"></div>
+            </div>
+          </div>
+
+          <div class="rs-box linkbox">
+            <div class="link-lace"></div>
+            <div class="link-title">&#9825; links &#9825;</div>
+            <div class="link-frame">
+              <a class="link-btn" href="https://github.com/euimi" target="_blank" rel="noopener">GitHub</a>
+              <a class="link-btn pink" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+              <a class="link-btn" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+              <a class="link-btn pink" href="mailto:you@email.com">Email</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </aside>
+
+  <div id="musicLightbox">
+    <div class="musicPopup">
+      <button id="closeMusicPopup" type="button" aria-label="Close">&#9825;</button>
+      <div class="musicPopupTitle">playlists &#9825;</div>
+      <div class="musicPopupContent">
+        <div id="playlistPage"><div class="playlistGrid" id="playlistGrid"></div></div>
+        <div id="songPage" style="display:none;">
+          <button id="backToPlaylists" type="button">&#9825; back</button>
+          <div class="playlistHeader">
+            <img id="selectedPlaylistCover" src="" alt="">
+            <div>
+              <div class="selectedPlaylistTitle" id="selectedPlaylistTitle"></div>
+              <div class="selectedPlaylistCaption" id="selectedPlaylistCaption"></div>
+            </div>
+          </div>
+          <div class="songList" id="songList"></div>
+          <div class="playerBottom">
+            <div class="popupControls">
+              <button id="popupPrevBtn" type="button">&#9198;</button>
+              <button id="popupPlayBtn" type="button">&#9654;</button>
+              <button id="popupNextBtn" type="button">&#9197;</button>
+            </div>
+            <div class="progressWrap">
+              <span id="currentTime">0:00</span>
+              <input type="range" id="progressBar" value="0" min="0" max="100">
+              <span id="durationTime">0:00</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  </div>
+
+</div>
+
+<script src="js/script.js?version=7.8"></script>
 </body>
 </html>
