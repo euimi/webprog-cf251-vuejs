@@ -33,7 +33,6 @@ document.addEventListener("DOMContentLoaded", function () {
     setInterval(updateClock, 1000);
   }
 
-  /* ---------- ACTIVE NAV LINK (SCROLL-SPY) ---------- */
   var navLinks = document.querySelectorAll(".nav-links a");
   var spyItems = [];
 
@@ -86,9 +85,8 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
-  /* ---------- 4. GALLERY LIGHTBOX + FILTER ---------- */
   var allPhotos = Array.prototype.slice.call(document.querySelectorAll(".gallery .gal-card img"));
-  var photos = allPhotos.slice();   
+  var photos = allPhotos.slice();
   var currentPhoto = 0;
 
   var box = document.createElement("div");
@@ -184,7 +182,6 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 
-  /* ---------- BACK-TO-TOP BUTTON ---------- */
   var topBtn = document.createElement("button");
   topBtn.className = "to-top";
   topBtn.type = "button";
@@ -200,7 +197,6 @@ document.addEventListener("DOMContentLoaded", function () {
     topBtn.classList.toggle("is-shown", window.scrollY > 300);
   }
 
-  /* ---------- SCROLL EVENTS ---------- */
   var ticking = false;
 
   window.addEventListener("scroll", function () {
@@ -216,13 +212,11 @@ document.addEventListener("DOMContentLoaded", function () {
   updateSpy();
   updateTopBtn();
 
-  /* ---------- 6. TAB TITLE ---------- */
   var originalTitle = document.title;
 
   document.addEventListener("visibilitychange", function () {
     document.title = document.hidden ? "come back soon \u2661" : originalTitle;
   });
-
 
   const playlists = [
     {
@@ -239,8 +233,8 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   ];
 
-  let currentPlaylist = 0;   
-  let playingPlaylist = 0;  
+  let currentPlaylist = 0;
+  let playingPlaylist = 0;
   let currentSong = 0;
 
   const $ = id => document.getElementById(id);
@@ -256,13 +250,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
   const FALLBACK_IMG = "this.onerror=null;this.src='cover.jpg'";
 
-  let engine = "none";        
+  let engine = "none";
   let ytPlayer = null;
   let ytReady = false;
-  let pendingLoad = null;      
+  let pendingLoad = null;
   let currentSongName = "";
   let progressTimer = null;
-  let candidateIds = [];       
+  let candidateIds = [];
   let candIdx = 0;
   let lastAutoplay = false;
 
@@ -452,7 +446,6 @@ document.addEventListener("DOMContentLoaded", function () {
   function prevSong() { loadSong(currentSong - 1, playingPlaylist, true); }
   function autoNext() { stepSong(1); }
 
-  /* ----- YouTube player ----- */
   function onPlayerReady() {
     ytReady = true;
     if (pendingLoad) {
@@ -465,7 +458,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
   function onPlayerStateChange(e) {
     if (engine !== "yt") return;
-    // 0 = ended, 1 = playing, 2 = paused, 3 = buffering, 5 = cued
     if (e.data === 1) {
       miniSongTitle.textContent = currentSongName;
       startProgressTimer();
@@ -480,7 +472,6 @@ document.addEventListener("DOMContentLoaded", function () {
   function onPlayerError(e) {
     if (engine !== "yt") return;
     console.error("YouTube player error:", e.data, "video:", candidateIds[candIdx]);
-    // bawal i-embed / hindi mahanap -> subukan ang susunod na link ng parehong kanta
     if ([2, 100, 101, 150].indexOf(e.data) !== -1 && candIdx + 1 < candidateIds.length) {
       candIdx++;
       if (lastAutoplay) ytPlayer.loadVideoById(candidateIds[candIdx]);
@@ -527,7 +518,6 @@ document.addEventListener("DOMContentLoaded", function () {
     }, 7000);
   }
 
-  /* ----- mp3 player events ----- */
   audio.addEventListener("timeupdate", function () { if (engine === "audio") updateProgress(); });
   audio.addEventListener("loadedmetadata", function () { if (engine === "audio") updateProgress(); });
   audio.addEventListener("play", updatePlayButtons);
@@ -541,7 +531,6 @@ document.addEventListener("DOMContentLoaded", function () {
     updatePlayButtons();
   });
 
-  /* ----- popup ----- */
   function fadePage(page) {
     page.classList.remove("musicPageFade");
     void page.offsetWidth;
@@ -641,7 +630,6 @@ document.addEventListener("DOMContentLoaded", function () {
   })();
   updatePlayButtons();
 
-  /* ---------- 8. "TODAY" CALENDAR ---------- */
   var calGrid = document.getElementById("calGrid");
   var calTitle = document.getElementById("calTitle");
   var calPrev = document.getElementById("calPrev");
@@ -711,7 +699,6 @@ document.addEventListener("DOMContentLoaded", function () {
     renderCalendar();
   }
 
-  /* ---------- 9. SNOOPY CURSOR ANIMATION ---------- */
   if (!reduceMotion && !window.matchMedia("(hover: none)").matches) {
     var CUR_DIR = "cursors/";
     var CUR_ANIMS = {
@@ -759,20 +746,10 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 });
 
-
-  const app = Vue.createApp({
-   data() {
-    return {
-     message: "CSS and Javascript in their own folders/files"
-    }
-   }
-  })
-  
-  app.mount('#app')
-
 const app = Vue.createApp({
   data() {
     return {
+      message: "CSS and Javascript in their own folders/files",
       manyFoods: [
         {name: 'Burrito', url: 'img_burrito.svg'},
         {name: 'Salad', url: 'img_salad.svg'},
