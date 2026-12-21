@@ -1,5 +1,5 @@
 <template>
-  <h1>My Page</h1>
+  <h1>Hello WEBPROG CF251 World!</h1>
   <personal-profile/>
   <food-item/>
   <food-item2/>
