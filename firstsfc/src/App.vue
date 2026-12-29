@@ -1,7 +1,17 @@
 <template>
-  <h1>Hello WEBPROG CF251 World!</h1>
-  <h3>Added this line using Github.dev</h3>
+  <h1>Food</h1>
+  <food-item/>
+  <food-item/>
+  <food-item/>
 </template>
 
 <script></script>
-<style></style>
+<style>
+  #app > div {
+    border: dashed black 1px;
+    display: inline-block;
+    margin: 10px;
+    padding: 10px;
+    background-color: Lightgreen;
+  }
+</style>
